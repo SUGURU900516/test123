@@ -1,0 +1,8 @@
+<app-practice></app-practice>
+<!-- <app-second></app-second> -->
+
+
+<!--
+<a routerLink="/">Practice</a>
+<a routerLink="/second">Second</a>
+<router-outlet></router-outlet> -->

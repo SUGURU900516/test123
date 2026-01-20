@@ -1,0 +1,9 @@
+<!-- track $index 這個Angular用來處理資料修改的唯一值 -->
+<!-- @for (data of arrayData; track $index) {
+  <h2>{{data}}</h2>-->
+<app-root></app-root>
+@for(data of this.arrayData2;track $index){
+@for(userData of data.userData; track $index){
+{{userData.userId}}
+}
+}

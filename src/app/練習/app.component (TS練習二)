@@ -1,0 +1,240 @@
+import { STRING_TYPE } from '@angular/compiler';
+import { Component } from '@angular/core';
+import { PracticeComponent } from "./practice/practice.component";
+import { SecondComponent } from "./second/second.component";
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss'],
+  imports: [SecondComponent, PracticeComponent],
+
+
+
+})
+export class AppComponent {
+  title = 'demo';
+}
+// inputData: any;
+
+
+
+//   ngOnInit(): void {
+//     let arrayData = [
+//       {
+//         userName: 'Allen',
+//         payMoney: 500,
+//       },
+//       {
+//         userName: 'Ben',
+//         payMoney: 20,
+//       },
+//       {
+//         userName: 'Eric',
+//         payMoney: 120,
+//       },
+//     ];
+
+//     let ansArray: Array<string> = [];
+
+//     // 第一題
+//     console.log(200 - 50 - (40 * 3));
+
+
+//     // 第二題
+//     console.log(5000 - (500 + 400) * 0.9);
+
+
+//     // 第三題
+//     // ↓↓↓↓我自己寫的
+//     // arrayData.forEach((item, index, array) => {
+//     //   if (item.payMoney >= 200) {
+//     //     item.userName = item.userName + "(VIP)";
+//     //   }
+//     // });
+//     for (let data of arrayData) {
+//       if (data.payMoney > 200) {
+//         ansArray.push(data.userName);
+//       }
+//     }
+
+//     console.log(ansArray);
+
+//     // 第四題
+//     this.calculateBmi(65, 165);
+//   }
+
+
+//   calculateBmi(weight: number, height: number) {
+//     let bmi = weight / ((height / 100) * (height / 100));
+//     console.log(bmi);
+//     let bmiStatus;
+//     if (bmi < 18.5) {
+//       bmiStatus = '過輕';
+//     } else if (bmi < 24) {
+//       bmiStatus = '正常';
+//     } else if (bmi < 27) {
+//       bmiStatus = '過重';
+//     } else {
+//       bmiStatus = '肥胖';
+//     }
+//   }
+// }
+
+
+// // 第五題
+// let jsonData = {
+//   name: "Allen",
+//   age: 18,
+//   job: {
+//     name: '戰士',
+//     lev: 20
+//   },
+//   props: [
+//     {
+//       propName: '金幣',
+//       amount: 15
+//     },
+//     {
+//       propName: '砲彈',
+//       amount: 3
+//     }
+//   ]
+// }
+// let newUserProps=[];
+
+
+// 用程式轉換成下面
+// let newJsonData = {
+//   userName: jsonData.name,
+//   userAge: jsonData.age,
+//   userJob: {
+//     jobName: jsonData.job.name,
+//     jobLev: jsonData.job.lev
+//   },
+//   userProps: newUserProps,
+
+// }
+
+
+
+
+
+  // 重組資料練習
+  // let jsonData = {
+  //   userEmail: 'aaa@gmail.com',
+  //   userPassword: '1234'
+  // }
+
+  // let newJsonData = {
+  //   email: jsonData.userEmail,
+  //   password: jsonData.userPassword,
+  // }
+
+
+  // Date練習
+  // let today = new Date();
+  // console.log(today);
+  // let stringData = '2026-01-02';
+  // let stringData2 = '2026-01-03';
+  // // 將你要設定的時間轉成時間格式
+  // let dataData = new Date(stringData);
+  // console.log(dataData);
+  // console.log(dataData.getFullYear());
+
+
+
+
+  // (設定一個初始值(從多少開始跑)設定一個條件式如果成立就繼續執行; 每執行完一次要做什麼事情)
+  // for (let i = 0; i < 21; i++) {
+  //   console.log(i);
+  // }
+
+  // 用for迴圈將['a', 'b', 'c', 'd']改成['a+d', 'b+d', 'c+d', 'd+d']
+  // let arrayData: Array<string> = ['a', 'b', 'c', 'd'];
+  // for (let i = 0; i < arrayData.length; i++) {
+  //   console.log(arrayData[i]=arrayData[i]+'+d');
+  // }
+
+  //第一題
+  // for (let i = 1; i <= 50; i++) {
+  //   console.log(i);
+  // }
+
+
+  //第二題
+  // for (let i = 1; i <= 50; i++) {
+  //   if (i % 2 != 0) {
+  //     console.log(i);
+  //   }
+  // }
+
+
+  //第三題
+  // for (let i = 1; i <= 50; i++) {
+  //   if (i % 3 == 2) {
+  //     console.log(i);
+  //   }
+  // }
+
+
+  //第四題
+  // let data = [
+  //   {
+  //     name: '小明',
+  //     age: 10
+  //   },
+  //   {
+  //     name: '小陳',
+  //     age: 24
+  //   },
+  //   {
+  //     name: '小王',
+  //     age: 16
+  //   },
+  // ]
+  // data.forEach((item, index, array) => {
+  //   if (item.name == '小王') {
+  //     data[index].age = 18;
+  //   }
+  // });
+
+  // console.log(data);
+
+  // 第五題
+  // let array = [4, 6, 1, 2, 7, 9, 12, 15, 13]
+  // for (let i = 0; i < array.length; i++) {
+  //   for (let j = 0; j < array.length; j++)
+  //     if (array[i] < array[j]) {
+  //       let temp = array[i];
+  //       array[j] = array[i];
+  //       array[i] = temp;
+  //     }
+  // }
+  // console.log(array[0])
+
+  // 第五題(老師教的)
+  // let arrayData = [4, 6, 1, 2, 7, 9, 12, 15, 13]
+  // let ans = arrayData[0];
+  // for (let data of arrayData) {
+  //   if (ans > data) {
+  //     ans = data;
+  //   }
+  // }
+  // console.log(ans);
+
+
+
+  // 第六題
+  // let stringData = "你好我是Allen";
+  // let ans = '';
+  // for (let i = stringData.length - 1; i > 0; i--) {
+  //   ans = ans + stringData[i];
+  // }
+  // console.log(ans);
+
+
+
+  // 第七題
+  //   let stringData = "我是Allen，你好";
+  //   console.log(stringData.slice(stringData.indexOf('Allen'), stringData.indexOf('Allen') + 5));
+

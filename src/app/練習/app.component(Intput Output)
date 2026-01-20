@@ -1,0 +1,45 @@
+//你要告訴系統你引用的套件/服務/函式 來自哪裡
+import { STRING_TYPE } from '@angular/compiler';
+import { Component } from '@angular/core';
+import { PracticeComponent } from './practice/practice.component'
+import { SecondComponent } from './second/second.component';
+import { FormsModule } from '@angular/forms';
+import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+
+
+// 設定這個TS跟哪個畫面/css綁定
+// 設定HTML引用的套件跟標籤名稱
+@Component({
+  // selector是這個畫面的標籤名稱
+  selector: 'app-root',
+  standalone: true,
+
+
+  // imports寫的是"畫面HTML"用到的套件跟元件名稱
+  imports: [
+    PracticeComponent,
+    SecondComponent,
+    FormsModule,
+    RouterOutlet,
+    RouterLinkActive,
+    RouterLink
+  ],
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss']
+
+
+  // 這個頁面的TS內容(寫在{}裡面)
+  // class後面寫的PracticeComponent叫作這個元件的名稱
+})
+export class AppComponent {
+  title = 'xxx';
+  }
+
+
+  // title = 'demo';
+  // inputData: string = '';
+  // constructor(private router: Router) { }
+
+  // ngOnInit(): void {
+  //   this.router.navigate(['/practice'])
+  // }

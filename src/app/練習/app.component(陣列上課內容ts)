@@ -1,0 +1,65 @@
+import { Component } from '@angular/core';
+
+
+@Component({
+
+  selector: 'app-root',
+  standalone: true,
+
+  imports: [
+  ],
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss']
+
+})
+export class AppComponent {
+  title = 'xxx';
+
+  arrayData2 = [
+    { id: 1, name: 'a' },
+    { id: 2, name: 'b' }
+  ];
+
+  arrayData3 = [
+    {
+      id: 1,
+      name: 'a',
+      userData: [
+        { userId: 1 }
+      ]
+    },
+    {
+      id: 2,
+      name: 'b',
+      userData: [
+        { userId: 2 }
+      ]
+    },
+    {
+      id: 3,
+      name: 'c',
+      userData: [
+        { userId: 3 }
+      ]
+    }
+  ];
+
+
+
+
+  // arrayData = ['B', 'C', 'A']
+
+    //arrayData2的程式
+    // for (let data of this.arrayData2) {
+    //   console.log(data.name);
+    // }
+  ngOnInit(): void {
+    for (let data of this.arrayData3) {
+      console.log(data.userData);
+      for (let userData of data.userData) {
+        console.log(userData.userId);
+      }
+    }
+  }
+}
+

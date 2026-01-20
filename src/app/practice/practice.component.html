@@ -1,0 +1,25 @@
+<!-- <p>practice works!</p> -->
+<!-- <app-second [name]="userName"></app-second> -->
+<!-- <input[{ngModel}]="inputData"> -->
+<!-- 組件會因為你在組件的TS中全域變數前面加上@Input()而新增一個屬性繫節 -->
+<!-- 屬性繫節的名稱就是你的變數名稱 後面放的內容就會傳遞進去組件中 -->
+<!-- <app-second[inputData2]="inputData"></app-second> -->
+<!-- <label>使用者名稱</label>
+<input [(ngModel)]="userName">
+<br>
+<label>使用者email</label>
+<input [(ngModel)]="useremail">
+<br>
+<label>使用者地址</label>
+<input [(ngModel)]="useradress">
+<br> -->
+<!-- <app-second [userName2]="userName" [useremail2]="useremail" [useradress2]="useradress" ></app-second> -->
+<!-- <app-second (outputEmit)="test($event)"></app-second> -->
+<h3>頁面A</h3>
+<h5>使用者名稱:{{userName}}</h5>
+<h5>使用者email:{{userEmail}}</h5>
+<h5>使用者地址:{{userAddress}}</h5>
+
+<hr>
+
+<app-second (submitData)="onSubmit($event)"></app-second>

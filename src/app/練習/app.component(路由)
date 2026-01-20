@@ -1,0 +1,31 @@
+<app-second></app-second>
+<app-practice></app-practice>
+
+
+
+<!-- 雙向繫結 -->
+<!-- [(ngModel)]是雙向綁定、雙向繫結 -->
+<!-- [(ngModel)]是雙向綁定、雙向繫結 -->
+<label>帳號:</label><input [(ngModel)]="inputData">
+
+
+<style>
+  .active {
+    color: red
+  }
+</style>
+
+
+
+<h1>Angular Router</h1>
+<nav>
+  <ul>
+    <li><a routerLink="/practice" routerLinkActive="active">Practice Component</a></li>
+    <li><a routerLink="/second" routerLinkActive="active">Second Component</a></li>
+  </ul>
+</nav>
+<button routerLink="/practice" routerLinkActive="active">Practice Component</button>
+<button routerLink="/second" routerLinkActive="active">Second Component</button>
+<h3 routerLink="/practice" routerLinkActive="active">Practice Component</h3>
+<!-- 導航頁面的內容會放在這裡 -->
+<router-outlet></router-outlet>
